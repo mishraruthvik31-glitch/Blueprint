@@ -1,0 +1,7 @@
+{
+  "name": "Blueprint - Student Innovation Initiative",
+  "description": "An educational innovation platform for students to transform ideas into learning projects. Initiative start by student of Columbus Public School - Naman Badsar.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
